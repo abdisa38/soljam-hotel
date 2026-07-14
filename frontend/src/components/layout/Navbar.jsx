@@ -51,7 +51,7 @@ const Navbar = () => {
                 className="flex items-center"
               >
                 <img 
-                  src="/logo.webp" 
+                  src="/soljam hotel logo.jpg" 
                   alt="Soljam Hotel" 
                   className="h-16 w-auto object-contain rounded-lg"
                 />

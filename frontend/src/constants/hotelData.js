@@ -160,10 +160,10 @@ export const faqs = [
 ]
 
 export const galleryImages = [
-  { src: 'https://images.unsplash.com/photo-1542314831-c6a4d14d8373?q=80&w=1200&auto=format&fit=crop', alt: 'Hotel Exterior' },
-  { src: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop', alt: 'Restaurant Interior' },
-  { src: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop', alt: 'Standard Room' },
-  { src: 'https://images.unsplash.com/photo-1560347876-aeef00ee58a1?q=80&w=1200&auto=format&fit=crop', alt: 'Lounge Area' },
-  { src: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=80&w=1200&auto=format&fit=crop', alt: 'Double Room' },
-  { src: 'https://images.unsplash.com/photo-1551882547-ff40c0d5bf8f?q=80&w=1200&auto=format&fit=crop', alt: 'Bathroom Details' },
+  { url: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT9le3ob-ePxz1i-6WWhMH27ylw8mtzFt4HhE3xl1rhA&s=10', title: 'Hotel Exterior', category: 'outdoor' },
+  { url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop', title: 'Restaurant Interior', category: 'restaurant' },
+  { url: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop', title: 'Standard Room', category: 'rooms' },
+  { url: 'https://images.unsplash.com/photo-1560347876-aeef00ee58a1?q=80&w=1200&auto=format&fit=crop', title: 'Lounge Area', category: 'rooms' },
+  { url: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=80&w=1200&auto=format&fit=crop', title: 'Double Room', category: 'rooms' },
+  { url: 'https://images.unsplash.com/photo-1551882547-ff40c0d5bf8f?q=80&w=1200&auto=format&fit=crop', title: 'Bathroom Details', category: 'rooms' },
 ]
