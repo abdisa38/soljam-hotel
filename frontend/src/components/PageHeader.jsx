@@ -20,7 +20,7 @@ const PageHeader = ({ title, subtitle, image }) => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-playfair font-bold text-white mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-playfair font-bold text-white mb-6">
             {title}
           </h1>
           {subtitle && (

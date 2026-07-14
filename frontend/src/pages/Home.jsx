@@ -25,16 +25,17 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-screen">
-        <Swiper
-          modules={[Autoplay, Pagination, EffectFade]}
-          effect="fade"
-          autoplay={{ delay: 5000, disableOnInteraction: false }}
-          pagination={{ clickable: true }}
-          loop
-          className="h-full"
-        >
-          {heroImages.map((image, index) => (
+      <section className="relative min-h-[100svh] flex items-center justify-center pt-24 pb-40">
+        <div className="absolute inset-0 z-0">
+          <Swiper
+            modules={[Autoplay, Pagination, EffectFade]}
+            effect="fade"
+            autoplay={{ delay: 5000, disableOnInteraction: false }}
+            pagination={{ clickable: true }}
+            loop
+            className="h-full w-full"
+          >
+            {heroImages.map((image, index) => (
             <SwiperSlide key={index}>
               <div className="relative h-full">
                 <img
@@ -48,8 +49,10 @@ const Home = () => {
           ))}
         </Swiper>
 
+        </div>
+
         {/* Hero Content */}
-        <div className="absolute inset-0 flex items-center justify-center z-10">
+        <div className="relative z-10 w-full">
           <div className="text-center px-4 max-w-5xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 50 }}
@@ -64,10 +67,10 @@ const Home = () => {
               >
                 Welcome to Luxury
               </motion.p>
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-playfair font-bold text-white mb-6 leading-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-playfair font-bold text-white mb-6 leading-tight">
                 {hotelInfo.tagline}
               </h1>
-              <p className="text-lg md:text-xl text-white text-opacity-90 mb-12 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-base sm:text-lg md:text-xl text-white text-opacity-90 mb-8 md:mb-12 max-w-3xl mx-auto leading-relaxed">
                 {hotelInfo.description}
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
