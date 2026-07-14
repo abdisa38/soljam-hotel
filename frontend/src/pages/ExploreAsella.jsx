@@ -129,7 +129,7 @@ const ExploreAsella = () => {
               className="relative h-96 rounded-luxury overflow-hidden shadow-2xl"
             >
               <img
-                src="https://images.pexels.com/photos/2803158/pexels-photo-2803158.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJPEDfg-ZIFA8YDE3RPyM8ylybPjNN-kzwV8Xbjz8Tx2PkGG-OYy3Hx2g-HistQj7CvGUg6eDwQN1aDVjk2MMga5Qglscx5ylIT06KCwFJjb6gGC_h5mV89A7qWvXPlMjOo4LddA=s680-w680-h510-rw"
                 alt="Running in Asella"
                 className="w-full h-full object-cover"
               />

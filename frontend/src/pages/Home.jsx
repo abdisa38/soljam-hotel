@@ -17,9 +17,9 @@ import { hotelInfo, stats, services, rooms, testimonials, faqs } from '../consta
 
 const Home = () => {
   const heroImages = [
-    'https://lh3.googleusercontent.com/gps-cs-s/APNQkAEQxNXnjlhMZZ_QgtSX3dtguGPJ-n0WvAsbNxqu1rLG3hO_UKX_ncEcsHriF9DwLu_DiX6tYTW2WuwHqUMa-iJ-pL18e-S63pxq_RWivVrobzTI8BR1US6RFiG6gZWA2pVdYY1U=s680-w680-h510-rw',
-    'https://lh3.googleusercontent.com/gps-cs-s/APNQkAFerrzNn7DOMjB8OVC17uTVIHuU7HR46Wp2LqO-dKXYXQKV-owHrVvOt8gOrT4HhnV4dZd-vyysxmszScajmZ9cc34HW5-1XnXpMrNVwG-Nz2vevGmenc-K66XTSO_sa8-1MlGv=s680-w680-h510-rw',
-    'https://lh3.googleusercontent.com/gps-cs-s/APNQkAHiG_3uaYHbEhuXcnG5vfVHf9H5KXNIp2c6GRWnn4UiEA6SUxlqjTZXOh9rBSoZVTJgy6sbaIqUZzy8sxXi29dfblPEs8CkOm2bTRS4AivAysJRFebkIAvKc1RMzl0k_fySCL0y=s680-w680-h510-rw',
+    'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT9le3ob-ePxz1i-6WWhMH27ylw8mtzFt4HhE3xl1rhA&s=10',
+    'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlHMHw4IMgfmC8Wn0Kb2jN65Z3mEAzd9ime2KbJWW_MA&s=10',
+    'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUPGvjBNx1PIVwZt31T65PWSkGAJj7K3PJ8I1hJllx3w&s=10',
   ]
 
   return (
@@ -125,7 +125,7 @@ const Home = () => {
             >
               <div className="relative h-[500px] rounded-luxury overflow-hidden">
                 <img
-                  src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHiG_3uaYHbEhuXcnG5vfVHf9H5KXNIp2c6GRWnn4UiEA6SUxlqjTZXOh9rBSoZVTJgy6sbaIqUZzy8sxXi29dfblPEs8CkOm2bTRS4AivAysJRFebkIAvKc1RMzl0k_fySCL0y=s680-w680-h510-rw"
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUnsugEq-BqZ-oZDEXNcYqDqGDC71Og2RZQnJX3RIfNA&s=10"
                   alt="Hotel Interior"
                   className="w-full h-full object-cover"
                 />
@@ -138,7 +138,7 @@ const Home = () => {
                 className="absolute -bottom-8 -right-8 w-64 h-64 rounded-luxury overflow-hidden shadow-2xl hidden md:block"
               >
                 <img
-                  src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFerrzNn7DOMjB8OVC17uTVIHuU7HR46Wp2LqO-dKXYXQKV-owHrVvOt8gOrT4HhnV4dZd-vyysxmszScajmZ9cc34HW5-1XnXpMrNVwG-Nz2vevGmenc-K66XTSO_sa8-1MlGv=s680-w680-h510-rw"
+                  src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjIzOYbPBvPjLMVXx0p1p6ynf9yI7CDSH2W01CFHYy1gysJl1dJYmlH7QeimHcN_duZlFURQR9xEwZ5ex-UQezXsinhxktAj1vMuFOTbeOnCbc9ZmhYol4Wc6t0QiWzTH0_YUSKJc6OWz_=s680-w680-h510-rw"
                   alt="Hotel Room"
                   className="w-full h-full object-cover"
                 />
@@ -325,7 +325,7 @@ const Home = () => {
       <section className="relative py-32 px-4">
         <div className="absolute inset-0">
           <img
-            src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEVA4INoWWRAIvQ_LJnhGh052WczLWR0RxcUHkAUSEMR-Vr14MVU383jk5bRhMeEOK3kXhjpOo1aMSEFt-c5DP_hcg_s8prrsbRgjN66Wc_ZpE_sY7-zaOYquka_sn4UpsWMuxl=s680-w680-h510-rw"
+            src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUJKpYn4SsbSl_LeNaXQU-DkLNkH1T0-o0Jzfs6l6oCHiNOaBcPio3LCbEMN4CaIfAqZXP9s7pt4yH-m-dWvTZojCICdkzEDnytddFiOpDueTNRNxQvLBTYCJaBwaTG0dma8VXti5e9sE9=s680-w680-h510-rw"
             alt="Hotel"
             className="w-full h-full object-cover"
           />
